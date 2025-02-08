@@ -1,4 +1,5 @@
 # **Интеграция на изкуствен интелект в училищата**
+## Статистика и анализ
 _Sidebar.<extension>
 
 ![image](https://github.com/user-attachments/assets/d9893aaf-eea9-4a22-98b3-07eed650d58c)
